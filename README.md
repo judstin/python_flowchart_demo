@@ -121,10 +121,6 @@ Run it directly to see sample output:
 python main.py
 ```
 
-## Contributing
-
-Issues and pull requests are welcome. This repo is intended as a learning reference, so suggestions that improve clarity or add useful examples are especially appreciated.
-
 ## License
 
 MIT — see [LICENSE](LICENSE) for details.
