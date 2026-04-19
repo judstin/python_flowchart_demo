@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-A minimal demo project showing how to use [pyFlowchart](https://github.com/cdfmlr/pyflowchart) to automatically generate flowcharts from Python source code.
+A minimal personal demo project showing how to use [pyFlowchart](https://github.com/cdfmlr/pyflowchart) to automatically generate flowcharts from Python source code. Mostly a reminder on how pyFlowchart works that I can come back to when needed.
 
 ## What is pyFlowchart?
 
